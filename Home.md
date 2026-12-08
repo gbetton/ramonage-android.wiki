@@ -8,4 +8,6 @@ Evolution possible a confirmer le besoin
 * affichage augmenté des appel des client(prochain rendez vous, type d'insert)
 * intégration du système de facturation électronique
 * ouverture d'un compte client pour demande de rdv avec choix de créneau à valider par l'admin
+* acheter domaine
+* 
 
