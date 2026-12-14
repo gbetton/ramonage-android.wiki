@@ -11,5 +11,4 @@ Evolution possible a confirmer le besoin
 * acheter domaine
 * installer l'app android dans auto
 * mise a jour auto de l'app android sur nouvelle livraison sans passé par play store
-* gestion absence de l'app
 
