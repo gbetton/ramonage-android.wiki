@@ -3,6 +3,7 @@ Evolution possible a confirmer le besoin
 * installer l'app android dans auto
 * deployer prod sur google cloud ou ovh
 * migrer donnée existants
+* backup bdd
 * (artisan)acheter domaine
 * (artisan)revoir des regles entre insert et chauffage
 * (artisan)plusieurs adresse par clients pour les clients avec plusieurs habitation -> affecter l'insert par client
