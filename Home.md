@@ -1,5 +1,4 @@
 Evolution possible a confirmer le besoin
-* mise a jour auto de l'app android sur nouvelle livraison sans passé par play store
 * installer l'app android dans auto
 * deployer prod sur google cloud ou ovh
 * migrer donnée existants
