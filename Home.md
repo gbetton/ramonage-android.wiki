@@ -1,5 +1,6 @@
 Evolution possible a confirmer le besoin
 * installer l'app android dans auto
+  * tester d'avoir l'app ouverte avec les rdv en meme temps que la nav
 * deployer prod sur google cloud ou ovh
 * migrer donnée existants
 * backup bdd
