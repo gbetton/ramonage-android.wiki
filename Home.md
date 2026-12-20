@@ -1,4 +1,5 @@
 Evolution possible a confirmer le besoin
+* theme dark/light
 * installer l'app android dans auto
   * tester d'avoir l'app ouverte avec les rdv en meme temps que la nav
 * deployer prod sur google cloud ou ovh
