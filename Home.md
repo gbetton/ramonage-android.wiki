@@ -1,6 +1,7 @@
 Evolution possible a confirmer le besoin
 * installer l'app android dans auto
   * tester d'avoir l'app ouverte avec les rdv en meme temps que la nav
+* (artisan)  revoir taille calendrier sur ordi client
 * (artisan) compte gmail pro ou garder le perso
 * (artisan) revoir creation de rdv: durée min/max, temps/distance rdv, uniformisation des interface(web, tel, car)
 * deployer prod sur google cloud ou ovh
