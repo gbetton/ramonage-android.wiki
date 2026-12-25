@@ -14,7 +14,8 @@ Evolution possible a confirmer le besoin
 * (artisan)pour les rdv indiquer le type d'intervention: ramonage, netoyage toit, ... et sur quel insert/chauffage se fait l’intervention
 * (artisan)siret pour entreprise
 * (artisan)affichage augmenté des appel des client(prochain rendez vous, type d'insert)
-* intégration du système de facturation électronique
+* intégration du système de facturation électronique(cyclone)
+* siaise des dépense avec prise de photo ou import fichier
 * ouverture d'un compte client pour demande de rdv avec choix de créneau à valider par l'admin
 
 
